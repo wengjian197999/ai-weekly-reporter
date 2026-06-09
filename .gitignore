@@ -1,0 +1,8 @@
+﻿# .gitignore for ai-weekly-reporter
+__pycache__/
+*.pyc
+*.pyo
+.env
+dist/
+build/
+*.spec
