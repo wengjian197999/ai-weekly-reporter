@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ??????
+fix_*.py
+strip_*.py
+check_*.py
